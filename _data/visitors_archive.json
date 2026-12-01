@@ -582,6 +582,488 @@
    "totals": {
     "visitors": 287
    }
+  },
+  "2026-11": {
+   "archived": "2026-12-01",
+   "browsers": [
+    {
+     "name": "Chrome",
+     "value": 225
+    },
+    {
+     "name": "Safari",
+     "value": 75
+    },
+    {
+     "name": "Firefox",
+     "value": 21
+    }
+   ],
+   "countries": [
+    {
+     "code": "GR",
+     "regions": [
+      {
+       "name": "Crete",
+       "visitors": 115
+      },
+      {
+       "name": "Attica",
+       "visitors": 79
+      },
+      {
+       "name": "Peloponnese",
+       "visitors": 5
+      },
+      {
+       "name": "Thessaly",
+       "visitors": 4
+      },
+      {
+       "name": "West Greece",
+       "visitors": 1
+      }
+     ],
+     "visitors": 209
+    },
+    {
+     "code": "TR",
+     "regions": [
+      {
+       "name": "Istanbul",
+       "visitors": 45
+      },
+      {
+       "name": "Şanlıurfa",
+       "visitors": 1
+      }
+     ],
+     "visitors": 46
+    },
+    {
+     "code": "US",
+     "regions": [
+      {
+       "name": "Georgia",
+       "visitors": 5
+      },
+      {
+       "name": "Virginia",
+       "visitors": 4
+      },
+      {
+       "name": "California",
+       "visitors": 1
+      },
+      {
+       "name": "Florida",
+       "visitors": 1
+      },
+      {
+       "name": "New York",
+       "visitors": 1
+      }
+     ],
+     "visitors": 13
+    },
+    {
+     "code": "DE",
+     "regions": [
+      {
+       "name": "Hesse",
+       "visitors": 6
+      },
+      {
+       "name": "Saarland",
+       "visitors": 4
+      },
+      {
+       "name": "Thuringia",
+       "visitors": 1
+      }
+     ],
+     "visitors": 12
+    },
+    {
+     "code": "IN",
+     "regions": [
+      {
+       "name": "National Capital Territory of Delhi",
+       "visitors": 5
+      },
+      {
+       "name": "Manipur",
+       "visitors": 1
+      }
+     ],
+     "visitors": 10
+    },
+    {
+     "code": "EE",
+     "regions": [
+      {
+       "name": "Harjumaa",
+       "visitors": 4
+      }
+     ],
+     "visitors": 4
+    },
+    {
+     "code": "FR",
+     "regions": [
+      {
+       "name": "Auvergne-Rhone-Alpes",
+       "visitors": 3
+      }
+     ],
+     "visitors": 3
+    },
+    {
+     "code": "GB",
+     "regions": [
+      {
+       "name": "England",
+       "visitors": 3
+      }
+     ],
+     "visitors": 3
+    },
+    {
+     "code": "NL",
+     "regions": [
+      {
+       "name": "South Holland",
+       "visitors": 2
+      }
+     ],
+     "visitors": 3
+    },
+    {
+     "code": "BR",
+     "regions": [
+      {
+       "name": "Sao Paulo",
+       "visitors": 2
+      }
+     ],
+     "visitors": 2
+    },
+    {
+     "code": "ES",
+     "regions": [
+      {
+       "name": "Catalonia",
+       "visitors": 1
+      },
+      {
+       "name": "Madrid",
+       "visitors": 1
+      }
+     ],
+     "visitors": 2
+    },
+    {
+     "code": "SG",
+     "regions": [],
+     "visitors": 2
+    },
+    {
+     "code": "AU",
+     "regions": [
+      {
+       "name": "Victoria",
+       "visitors": 1
+      }
+     ],
+     "visitors": 1
+    },
+    {
+     "code": "BD",
+     "regions": [
+      {
+       "name": "Mymensingh Division",
+       "visitors": 1
+      }
+     ],
+     "visitors": 1
+    },
+    {
+     "code": "CN",
+     "regions": [],
+     "visitors": 1
+    },
+    {
+     "code": "EC",
+     "regions": [
+      {
+       "name": "Provincia de Pichincha",
+       "visitors": 1
+      }
+     ],
+     "visitors": 1
+    },
+    {
+     "code": "ID",
+     "regions": [
+      {
+       "name": "South Sulawesi",
+       "visitors": 1
+      }
+     ],
+     "visitors": 1
+    },
+    {
+     "code": "IT",
+     "regions": [
+      {
+       "name": "Sardinia",
+       "visitors": 1
+      }
+     ],
+     "visitors": 1
+    },
+    {
+     "code": "JP",
+     "regions": [
+      {
+       "name": "Tokyo",
+       "visitors": 1
+      }
+     ],
+     "visitors": 1
+    },
+    {
+     "code": "KR",
+     "regions": [
+      {
+       "name": "Seoul",
+       "visitors": 1
+      }
+     ],
+     "visitors": 1
+    },
+    {
+     "code": "LT",
+     "regions": [
+      {
+       "name": "Vilnius",
+       "visitors": 1
+      }
+     ],
+     "visitors": 1
+    },
+    {
+     "code": "MK",
+     "regions": [],
+     "visitors": 1
+    },
+    {
+     "code": "PR",
+     "regions": [],
+     "visitors": 1
+    },
+    {
+     "code": "ZA",
+     "regions": [
+      {
+       "name": "Western Cape",
+       "visitors": 1
+      }
+     ],
+     "visitors": 1
+    }
+   ],
+   "days": {
+    "2026-11-01": 10,
+    "2026-11-02": 8,
+    "2026-11-03": 17,
+    "2026-11-04": 14,
+    "2026-11-05": 14,
+    "2026-11-06": 16,
+    "2026-11-07": 6,
+    "2026-11-08": 6,
+    "2026-11-09": 21,
+    "2026-11-10": 17,
+    "2026-11-11": 5,
+    "2026-11-12": 14,
+    "2026-11-13": 9,
+    "2026-11-14": 2,
+    "2026-11-15": 5,
+    "2026-11-16": 23,
+    "2026-11-17": 9,
+    "2026-11-18": 7,
+    "2026-11-19": 23,
+    "2026-11-20": 24,
+    "2026-11-21": 3,
+    "2026-11-22": 4,
+    "2026-11-23": 17,
+    "2026-11-24": 15,
+    "2026-11-25": 4,
+    "2026-11-26": 8,
+    "2026-11-27": 4,
+    "2026-11-28": 1,
+    "2026-11-29": 2,
+    "2026-11-30": 8
+   },
+   "devices": [
+    {
+     "name": "Phones",
+     "value": 64
+    },
+    {
+     "name": "Tablets and small laptops",
+     "value": 22
+    },
+    {
+     "name": "Computer monitors",
+     "value": 218
+    },
+    {
+     "name": "Large monitors",
+     "value": 17
+    }
+   ],
+   "pages": [
+    {
+     "name": "/",
+     "value": 137
+    },
+    {
+     "name": "/internal",
+     "value": 45
+    },
+    {
+     "name": "/members/pittis",
+     "value": 16
+    },
+    {
+     "name": "/members/marouga",
+     "value": 14
+    },
+    {
+     "name": "/webapps",
+     "value": 13
+    },
+    {
+     "name": "/visitors",
+     "value": 13
+    },
+    {
+     "name": "/publications",
+     "value": 10
+    },
+    {
+     "name": "/members",
+     "value": 9
+    },
+    {
+     "name": "/publications/pre-bilaterian-signaling",
+     "value": 7
+    },
+    {
+     "name": "/members/pyrris",
+     "value": 7
+    },
+    {
+     "name": "/publications/kedros",
+     "value": 6
+    },
+    {
+     "name": "/members/delidaki",
+     "value": 5
+    },
+    {
+     "name": "/members/zirdeli",
+     "value": 5
+    },
+    {
+     "name": "/contact",
+     "value": 4
+    },
+    {
+     "name": "/members/tsiftsis",
+     "value": 4
+    },
+    {
+     "name": "/members/paterakis",
+     "value": 4
+    },
+    {
+     "name": "/research",
+     "value": 4
+    },
+    {
+     "name": "/teaching",
+     "value": 4
+    },
+    {
+     "name": "/members/kapsetaki",
+     "value": 3
+    },
+    {
+     "name": "/publications/olfactory-code",
+     "value": 2
+    },
+    {
+     "name": "/publications/pre-neuronal-origins",
+     "value": 2
+    },
+    {
+     "name": "/join",
+     "value": 2
+    }
+   ],
+   "referrers": [
+    {
+     "name": "Google",
+     "value": 38
+    },
+    {
+     "name": "imbb.forth.gr",
+     "value": 11
+    },
+    {
+     "name": "www.imbb.forth.gr",
+     "value": 8
+    },
+    {
+     "name": "chatgpt.com",
+     "value": 7
+    },
+    {
+     "name": "www.bing.com",
+     "value": 1
+    }
+   ],
+   "systems": [
+    {
+     "name": "Windows",
+     "value": 89
+    },
+    {
+     "name": "macOS",
+     "value": 86
+    },
+    {
+     "name": "Linux",
+     "value": 81
+    },
+    {
+     "name": "iOS",
+     "value": 40
+    },
+    {
+     "name": "Android",
+     "value": 24
+    },
+    {
+     "name": "Chrome OS",
+     "value": 1
+    }
+   ],
+   "totals": {
+    "visitors": 316
+   }
   }
  },
  "since": "2026-09-28"
