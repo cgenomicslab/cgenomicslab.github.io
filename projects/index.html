@@ -15,8 +15,6 @@ group: projects
 {% if p.url %}<a class="project-shot" href="{{ p.url }}" target="_blank" rel="noopener noreferrer"><img src="{{ p.img }}" alt="" loading="lazy"></a>{% else %}<span class="project-shot"><img src="{{ p.img }}" alt="" loading="lazy"></span>{% endif %}
 <div class="project-body">
 <h2>{{ p.name }}</h2>
-<p class="webapp-tagline">{{ p.tagline }}</p>
-{{ p.text | markdownify }}
 {% if p.partners %}<p class="project-partners">With {{ p.partners }}</p>{% endif %}
 {% if p.tags %}<ul class="theme-keywords">{% for k in p.tags %}<li>{{ k }}</li>{% endfor %}</ul>{% endif %}
 {% if p.url %}<p class="webapp-actions"><a class="theme-tool project-signin" href="{{ p.url }}" target="_blank" rel="noopener noreferrer">Sign in</a></p>{% else %}<p class="project-soon">Private page in preparation</p>{% endif %}

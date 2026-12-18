@@ -171,8 +171,7 @@ one entry per app in `_data/webapps.yml` (name, url, tagline, text, screenshot i
 ### Projects
 
 Projects with partners outside the lab, each with a private page behind a login at
-`projects.cgenomicslab.org/<id>/`: one entry per project in `_data/projects.yml` (id, name, tagline,
-text, picture in `static/img/projects/`, url, optional partners, tags). Shown at `/projects/`.
+`projects.cgenomicslab.org/<id>/`: one entry per project in `_data/projects.yml` (id, name, picture in `static/img/projects/`, url, optional partners, tags). Shown at `/projects/`.
 Leave `url` out until the private page is live; the card then says it is in preparation.
 The list is public, so name partners only with their agreement.
 
