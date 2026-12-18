@@ -1,0 +1,18 @@
+# Projects with partners outside the lab (shown on /projects/). Each has a private page behind a login.
+#   id:       short name, also the folder on projects.cgenomicslab.org
+#   name:     project title
+#   tagline:  one line under the title
+#   text:     one or two sentences (Markdown)
+#   img:      picture in static/img/projects/ (webp, 1440 x 810)
+#   url:      address of the private page; leave out until the page is live
+#   partners: optional, who we work with (only with their agreement)
+#   tags:     short keywords
+
+- id: gmp
+  name: Ageing of myeloid progenitors
+  tagline: Granulocyte-monocyte progenitors in young and old bone marrow
+  text: |
+    Which genes and chromatin features change with age in the marrow cells that make neutrophils and monocytes, in mouse and across species.
+  img: /static/img/projects/gmp.webp
+  url: https://projects.cgenomicslab.org/gmp/
+  tags: [Single-cell RNA, Chromatin, Ageing, Comparative genomics]

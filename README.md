@@ -52,6 +52,7 @@ _data/research.yml            Research themes (homepage + Research page)
 _publications/*.md            One file per paper (+ _layouts/publication.html)
 research/index.html           Full Research page
 _data/webapps.yml             WebApps (KEDROS, …) shown on webapps/index.html
+_data/projects.yml            Projects with outside partners, shown on projects/index.html
 publications/index.md         Full Publications page
 teaching/index.html           Full Teaching page
 join/ internal/               Other sub-pages
@@ -166,6 +167,14 @@ The BibTeX entry on each paper page is generated from these fields.
 Web applications run by the lab (not code repositories, which are under "Code" → GitHub):
 one entry per app in `_data/webapps.yml` (name, url, tagline, text, screenshot in
 `static/img/webapps/`, the `_publications/` file of its paper, tags). Shown at `/webapps/`.
+
+### Projects
+
+Projects with partners outside the lab, each with a private page behind a login at
+`projects.cgenomicslab.org/<id>/`: one entry per project in `_data/projects.yml` (id, name, tagline,
+text, picture in `static/img/projects/`, url, optional partners, tags). Shown at `/projects/`.
+Leave `url` out until the private page is live; the card then says it is in preparation.
+The list is public, so name partners only with their agreement.
 
 ### Teaching / lab photos / navigation
 

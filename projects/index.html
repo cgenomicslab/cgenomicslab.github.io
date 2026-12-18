@@ -1,0 +1,30 @@
+---
+title: Projects
+layout: default
+group: projects
+---
+{%- comment -%} Projects are edited in _data/projects.yml. {%- endcomment -%}
+<div class="container">
+<section class="projects-page">
+<h1 class="section-title">Projects</h1>
+<p class="publications-intro">Work with partners outside the lab. Each project has a private page with its data and results; partners sign in with the account they were given.</p>
+
+<div class="projects-grid">
+{% for p in site.data.projects %}
+<article class="project-card" id="{{ p.id }}">
+{% if p.url %}<a class="project-shot" href="{{ p.url }}" target="_blank" rel="noopener noreferrer"><img src="{{ p.img }}" alt="" loading="lazy"></a>{% else %}<span class="project-shot"><img src="{{ p.img }}" alt="" loading="lazy"></span>{% endif %}
+<div class="project-body">
+<h2>{{ p.name }}</h2>
+<p class="webapp-tagline">{{ p.tagline }}</p>
+{{ p.text | markdownify }}
+{% if p.partners %}<p class="project-partners">With {{ p.partners }}</p>{% endif %}
+{% if p.tags %}<ul class="theme-keywords">{% for k in p.tags %}<li>{{ k }}</li>{% endfor %}</ul>{% endif %}
+{% if p.url %}<p class="webapp-actions"><a class="theme-tool project-signin" href="{{ p.url }}" target="_blank" rel="noopener noreferrer">Sign in</a></p>{% else %}<p class="project-soon">Private page in preparation</p>{% endif %}
+</div>
+</article>
+{% endfor %}
+</div>
+
+<a href="/" class="section-link">← Back to home</a>
+</section>
+</div>

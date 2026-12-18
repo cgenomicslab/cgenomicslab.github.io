@@ -1186,6 +1186,55 @@ section:last-of-type {
     font-size: 0.95rem;
 }
 
+/* /projects/ */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 2rem 1.75rem;
+    padding: 1.5rem 0 2.5rem;
+}
+.project-shot {
+    display: block;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+    transition: box-shadow 0.25s ease;
+}
+.project-shot::after {
+    content: none !important;
+}
+a.project-shot:hover {
+    box-shadow: 2px 2px 18px #4682B455;
+}
+.project-shot img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+.project-body h2 {
+    font-size: 1.2rem;
+    margin: 0;
+}
+.project-body p {
+    color: var(--text-light);
+    line-height: 1.6;
+}
+.project-partners,
+.project-soon {
+    font-size: 0.9rem;
+    color: var(--text-muted) !important;
+}
+.theme-tool.project-signin {
+    border-color: #4682B4;
+    color: #4682B4;
+}
+.theme-tool.project-signin:hover {
+    background: #4682B4;
+    color: #fff;
+}
+
 /* /research/ */
 .research-page {
     padding: 2.5rem 0 3rem;
@@ -1789,6 +1838,16 @@ section[id] {
    CSS ADDITIONS FOR CGLAB WEBSITE
    Add this to the end of your main.css
    ========================================= */
+
+/* Projects nav link styling */
+.nav-projects a {
+    color: #4682B4 !important;
+    font-weight: 500;
+}
+
+.nav-projects a:hover {
+    color: #36648b !important;
+}
 
 /* Internal nav link styling */
 .nav-internal a {
