@@ -17,3 +17,9 @@
   img: /static/img/projects/glycolysis.webp
   url: https://projects.cgenomicslab.org/glycolysis/
   tags: [Mucormycosis, Comparative genomics, Protein structure, Expression]
+
+- id: inp-optic-lobe
+  name: Shared programmes in fly neural progenitors
+  img: /static/img/projects/inp-optic-lobe.webp
+  url: https://projects.cgenomicslab.org/inp-optic-lobe/
+  tags: [Single-cell RNA, Neural progenitors, Cell type evolution, Chromatin]
