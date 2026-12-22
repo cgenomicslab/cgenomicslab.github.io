@@ -11,3 +11,9 @@
   img: /static/img/projects/gmp.webp
   url: https://projects.cgenomicslab.org/gmp/
   tags: [Single-cell RNA, Chromatin, Ageing, Comparative genomics]
+
+- id: glycolysis
+  name: Glycolysis in Mucorales
+  img: /static/img/projects/glycolysis.webp
+  url: https://projects.cgenomicslab.org/glycolysis/
+  tags: [Mucormycosis, Comparative genomics, Protein structure, Expression]
